@@ -19,8 +19,8 @@ shell-integration-features = no-cursor
 
 mouse-hide-while-typing = true
 
-theme = noctalia
-
 # Cursor trail: boo (https://github.com/hced/ghostty-cursor-trails)
 custom-shader = ./shaders/boo-cursor.glsl
 custom-shader-animation = always
+
+theme = noctalia
