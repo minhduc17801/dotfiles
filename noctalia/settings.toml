@@ -1,0 +1,123 @@
+config_version = 15
+
+[bar.default]
+background_opacity = 0.6
+center = [ "cat", "clock", "cat_2" ]
+concave_edge_corners = false
+end = [ "media", "tray", "screenshot", "recorder", "notifications", "clipboard", "network", "volume" ]
+margin_edge = 4
+margin_ends = 12
+margin_opposite_edge = 4
+padding = 12
+scale = 1.15
+start = [ "session", "group:g1", "workspaces", "taskbar", "audio_visualizer" ]
+thickness = 28
+widget_spacing = 8
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    enabled = true
+    fill = "primary"
+    id = "g1"
+    members = [ "cpu", "ram" ]
+    opacity = 0.2
+    padding = 6.0
+
+[control_center]
+width = 960
+
+[dock]
+background_opacity = 0.6
+cross_axis_padding = 4
+icon_size = 24
+item_spacing = 4
+main_axis_padding = 4
+
+[location]
+auto_locate = true
+
+[lockscreen]
+blur_intensity = 0.0
+tint_intensity = 0.0
+transition = [ "fade", "zoom" ]
+transition_duration = 1000
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+[plugin_settings."noctalia/screen_recorder"]
+video_source = "portal"
+
+[plugin_settings."noctalia/translator"]
+target_lang = "vi"
+
+[plugins]
+enabled = [ "noctalia/translator", "dotnetrob/cat", "noctalia/bongocat", "noctalia/screen_recorder" ]
+
+[shell]
+font_family = "Noto Sans"
+polkit_agent = true
+settings_window_translucent = true
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.panel]
+    control_center_placement = "floating"
+    open_near_click_control_center = true
+    transparency_mode = "glass"
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "soft"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kcolorscheme", "niri", "qt" ]
+    community_ids = [ "opencode", "bat", "tmux" ]
+
+[wallpaper.default]
+path = "/home/minh/Pictures/Wallpapers/wallhaven-zpvvyo_2560x1440.png"
+
+[widget.cat]
+cat_color = "on_surface"
+cat_color_mode = "custom"
+cat_size = 32
+type = "dotnetrob/cat:cat"
+
+[widget.cat_2]
+type = "noctalia/bongocat:cat"
+
+[widget.clock]
+anchor = true
+
+[widget.media]
+capsule_fill = "primary"
+capsule_opacity = 0.2
+capsule_radius = "auto"
+hide_artist = true
+hide_when_no_media = true
+rotate_album_art = true
+show_progress = true
+
+[widget.network]
+show_label = false
+
+[widget.recorder]
+type = "noctalia/screen_recorder:recorder"
+
+[widget.taskbar]
+only_active_workspace = true
+
+[widget.workspaces]
+active_pill_size = 1.0
+show_labels = false
